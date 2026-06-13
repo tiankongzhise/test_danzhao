@@ -1,0 +1,28 @@
+# 外部源库导入配置
+#
+# 本项目优先从已有抓取整理项目的文档中导入权威源、学校官网、
+# 微信公众号和最近 5 年高职单招学校库，不在第一阶段重复抓取。
+
+[external_source_project]
+# 已有项目的本地路径。默认留空，后续由用户、.env 或部署环境指定。
+external_source_project_path = ""
+
+# 需要扫描的外部项目文档匹配规则，相对于 external_source_project_path。
+external_source_docs_glob = "docs/**/*.md"
+
+# docs_first 表示优先从外部项目文档导入，不重复抓取。
+source_import_mode = "docs_first"
+
+# 源注册表与学校库是后续采集器开发的必要依赖。
+required_for_bootstrap = true
+
+[import_rules]
+# 文档必须能用支持中文的编码正确读取。
+preferred_encoding = "utf-8"
+
+# 导入记录需要保留来源文档路径和解析时间，方便追踪。
+keep_source_document_path = true
+keep_import_timestamp = true
+
+# 字段缺失时不静默猜测，标记为待人工确认。
+mark_missing_fields_for_review = true
