@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目记忆与交付纪律"
+  short_description: "约束上下文、uv、编码、网络、worktree、文档和提交。"
+  default_prompt: "Use $project-memory-and-delivery-discipline to work on this project with context review, AGENTS.md memory, uv, encoding, network fetching fallbacks, worktree/subagent coordination, documentation, planning, and Chinese commit discipline."
